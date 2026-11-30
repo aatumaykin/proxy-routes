@@ -33,3 +33,4 @@ t3.codes
 paseo.sh
 tailscale.com
 onorca.dev
+dougbot.app
