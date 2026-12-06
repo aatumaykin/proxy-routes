@@ -34,3 +34,5 @@ paseo.sh
 tailscale.com
 onorca.dev
 dougbot.app
+minimax.io
+hailuo.ai
