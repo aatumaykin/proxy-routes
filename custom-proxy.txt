@@ -38,3 +38,4 @@ minimax.io
 hailuo.ai
 apple.com
 alchemer.com
+global.fujitsu
