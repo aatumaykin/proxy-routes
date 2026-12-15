@@ -41,3 +41,4 @@ alchemer.com
 global.fujitsu
 strix.jreb.nl
 apkfab.com
+archlinuxarm.org
