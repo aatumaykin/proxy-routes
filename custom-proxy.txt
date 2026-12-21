@@ -44,3 +44,4 @@ apkfab.com
 archlinuxarm.org
 api.revanced.app
 apkmirror.com
+fxembed.com
