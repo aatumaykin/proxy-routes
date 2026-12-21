@@ -42,3 +42,5 @@ global.fujitsu
 strix.jreb.nl
 apkfab.com
 archlinuxarm.org
+api.revanced.app
+apkmirror.com
