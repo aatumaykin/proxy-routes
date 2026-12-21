@@ -45,3 +45,5 @@ archlinuxarm.org
 api.revanced.app
 apkmirror.com
 fxembed.com
+api.fxtwitter.com
+api.fxbsky.app
