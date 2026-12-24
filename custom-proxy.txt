@@ -49,3 +49,4 @@ api.fxtwitter.com
 api.fxbsky.app
 mysku-st.ru
 mysku-st.net
+cloudscape.design
